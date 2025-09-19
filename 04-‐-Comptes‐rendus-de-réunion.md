@@ -1,5 +1,5 @@
 # CR #01 - Réunion de cadrage
-Section rédigée sur base de la [demande #3: Cadrage avec l'équipe](https://github.com/dellou10/PRO_exemple_dewdyl95/issues/3)  
+Section rédigée sur base de la [demande #3: Cadrage avec l'équipe](https://github.com/dellou10/PRO_DelLou10/issues/3)  
   
 Les spécifications de la réunion de cadrage
 
